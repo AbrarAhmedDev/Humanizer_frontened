@@ -6,6 +6,7 @@ import 'package:file_picker/file_picker.dart';
 import 'package:http/http.dart' as http;
 import 'package:universal_html/html.dart' as html;
 import 'onboarding_screen.dart'; // Separate onboarding file
+import 'home_page.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -55,7 +56,7 @@ class MyApp extends StatelessWidget {
           background: AppColors.bg,
         ),
       ),
-      home: const OnboardingScreen(), // from onboarding_screen.dart
+      home: const HomePage(), // from onboarding_screen.dart
     );
   }
 }
