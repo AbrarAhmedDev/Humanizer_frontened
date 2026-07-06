@@ -1,13 +1,20 @@
 {
-    "name": "humanizer_frontened",
-    "short_name": "humanizer_frontened",
+    "name": "HumanizerPlus",
+    "short_name": "HumanizerPlus",
     "start_url": ".",
+    "scope": "/",
     "display": "standalone",
     "background_color": "#ffffff",
     "theme_color": "#ffffff",
-    "description": "A new Flutter project.",
+    "description": "HumanizerPlus is a free AI Humanizer that transforms AI-generated text into natural, human-like writing. Improve readability while preserving the original meaning in seconds.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
+    "lang": "en-US",
+    "categories": [
+        "productivity",
+        "utilities",
+        "education"
+    ],
     "icons": [
         {
             "src": "icons/Icon-192.png",
