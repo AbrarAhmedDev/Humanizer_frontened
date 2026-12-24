@@ -3,7 +3,7 @@ import 'dart:typed_data';
 import 'package:http/http.dart' as http;
 
 class ApiService {
-   static const String baseUrl = 'https://welcoming-passion-production-a389.up.railway.app/api/humanize';
+   static const String baseUrl = 'https://humanizer-wasif.onrender.com/api/humanize';
   // static const String baseUrl = 'http://localhost:3000/api/humanize';
   static Future<String?> humanizeRawText(String text) async {
     try {
